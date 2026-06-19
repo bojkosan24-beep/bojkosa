@@ -50,8 +50,7 @@ nav {
     transition: color 0.3s;
 }
 
-.nav-menu a:hover,
-.nav-menu a:active {
+.nav-menu a:hover {
     color: #00ffcc;
 }
 
@@ -291,6 +290,7 @@ body.contact {
     justify-self: center;
     justify-items: center;
 }
+
 footer.foot {
     justify-content: none;
     align-items: none;
